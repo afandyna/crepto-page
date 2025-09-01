@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Black Market</title>
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="main.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+<!-- --------------------------------- branding ------------------------------------------ -->
+    <header class="site-header">
+      <div class="branding">
+        <i class="fa-brands fa-btc"></i>
+        <div>
+          <h1>Black Market</h1>
+          <p class="subtitle">Direct update of the interface <span class="brand">Binance</span></p>
+        </div>
+      </div>
+<!-- ----------------------------------------- controls --------------------------------------- -->
+      <div class="controls">
+        <label for="intervalSelect">Refresh rate</label>
+        <select id="intervalSelect" aria-label="Refresh rate">
+          <option value="5000" selected>Every 5 seconds</option>
+          <option value="10000">Every 10 seconds</option>
+          <option value="30000">Every 30 seconds</option>
+          <option value="60000">Every 1 minute</option>
+        </select>
+        <button id="updateBotom" class="Data">Update now</button>
+      </div>
+    </header>
+<!-- ----------------------------------------- cards ---------------------------------------------- -->
+<main class="container">
+  <section id="statusBar" class="status-bar">
+    <div>Last update: <span id="lastUpdated">—</span></div>
+    <div id="apiStatus" class="api-status">Status: <span class="badge gray">In waiting</span></div>
+  </section>
+<!-- ----------------------------------------- status-bar ---------------------------------------------- -->
+      <section id="cards" class="card-grid">
+        <!-- Automatic Cards are created from JavaScript -->
+      </section>
+    </main>
+<!-- ------------------------------------------- footer --------------------------------------- -->
+    <footer class="site-footer">
+      <p>Prices from <span class="brand">Binance</span> For display purposes only.</p>
+    </footer>
+<!-- -------------------------------------------- End ----------------------------------------- -->
+  </body>
+</html>
