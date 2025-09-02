@@ -201,9 +201,20 @@ select:focus{
   font-size:12px; 
   border:1px solid rgba(255,255,255,0.1);
 }
-.badge.gray{ color:#c8c8ce; background:#2a2d34; }
-.badge.green{ color:#d5ffd8; background:#1f3a26; border-color:#295534; }
-.badge.red{ color:#ffd5d5; background:#3a1f1f; border-color:#553029; }
+.badge.gray{ 
+  color:#c8c8ce; 
+  background:#2a2d34; 
+}
+.badge.green{ 
+  color:#d5ffd8; 
+  background:#1f3a26; 
+  border-color:#295534; 
+}
+.badge.red{ 
+  color:#ffd5d5; 
+  background:#3a1f1f; 
+  border-color:#553029; 
+}
 .badge.gold{ 
   color:#312400; 
   background: linear-gradient(135deg, #f8e39b, #d4af37); 
